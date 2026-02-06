@@ -1,0 +1,11 @@
+name: CyberNexo
+version: '0.3'
+main: me.luka.cyberNexo.CyberNexo
+api-version: '1.21'
+depend: [PlaceholderAPI]
+
+commands:
+  gorgila:
+    description: გორგილა არის ტროლი მეთქი
+    usage: /gorgila
+    aliases: [gorgilla]
